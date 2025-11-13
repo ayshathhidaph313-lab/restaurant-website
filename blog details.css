@@ -1,0 +1,71 @@
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+}
+.set1{
+
+    background-image: url(restaurant22.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 600px;
+}
+.sub{
+    right: 350px;
+    top: 100px;
+    padding: 0px 40px;
+    display: none;
+}
+.blg:hover{
+    color: orangered;
+}
+
+.blog:hover .sub{
+    display: block;
+}
+.sub li a{
+    display: block;
+}
+.btn{
+    width: 200px;
+    color: gray;
+}
+.icon{
+    width: 300px;
+}
+.text:hover{
+    color: orangered;
+}
+.quote{
+background-color: rgb(185, 176, 176);
+line-height: 25px;
+}
+.box{
+border-left: 3px solid black;
+}
+.icon1{
+    width: 230px;
+}
+.area{
+    height: 200px;
+}
+.btn1{
+    background-color: white;
+    border: 1px solid orange;
+}
+.btn1:hover{
+    color: white;
+    background-color: orange;
+}
+.set7{
+   background-color: black;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.hr1{
+    width: 50px;
+    height: 2px;
+}
